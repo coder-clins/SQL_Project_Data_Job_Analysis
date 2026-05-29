@@ -8,8 +8,8 @@ Question: What are the most in-demand skills for data analysts?
 */
 
 SELECT
-    COUNT(*) AS job_vacancies,
-    skills
+    skills,
+    COUNT(*) AS job_vacancies
 FROM job_postings_fact
 INNER JOIN skills_job_dim
     ON skills_job_dim.job_id = job_postings_fact.job_id
